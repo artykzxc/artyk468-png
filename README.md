@@ -1,24 +1,25 @@
- 
 <div align="center">
 
 # `artyk468-png`
 
-### `> SOFTWARE_DEVELOPER.exe`
+### `> REGULAR_HUMAN.exe`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=600&lines=Initializing+developer+profile...;Building+projects+with+Python+%26+JavaScript;Exploring+Linux+%26+open-source;Turning+ideas+into+working+software" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+just+a+regular+human.;Slightly+obsessed+with+science+%26+tech.;I+break+things.+Then+I+fix+them.;I+use+Arch%2C+btw.;Loading+curiosity...+100%25" alt="Typing SVG" />
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
-│  USER       : artyk468-png                                    │
-│  ROLE       : Software Developer                             │
-│  OS         : Linux                                           │
-│  STATUS     : Building and learning                           │
-│  INTERESTS  : Programming | Linux | Open Source               │
+│  USER      : artyk468-png                                    │
+│  SPECIES   : Regular human                                   │
+│  OBSESSION : Science, a little too much                      │
+│  OS        : Linux (Arch, btw)                               │
+│  MOOD      : Curious                                         │
+│  STATUS    : Learning, breaking, fixing                      │
 └──────────────────────────────────────────────────────────────┘
 ```
 
 [![GitHub](https://img.shields.io/badge/GitHub-artyk468--png-111111?style=for-the-badge&logo=github&logoColor=39FF14)](https://github.com/artyk468-png)
 [![Repositories](https://img.shields.io/badge/Repositories-Explore-111111?style=for-the-badge&logo=github&logoColor=39FF14)](https://github.com/artyk468-png?tab=repositories)
+![Profile views](https://komarev.com/ghpvc/?username=artyk468-png&label=VISITORS&color=39ff14&style=for-the-badge&labelColor=111111)
 
 </div>
 
@@ -27,34 +28,47 @@
 ## `01 // ABOUT_ME`
 
 ```python
-class Developer:
+class RegularHuman:
     def __init__(self):
         self.username = "artyk468-png"
-        self.role = "Software Developer"
-        self.environment = "Linux"
-        self.interests = [
-            "Software Development",
-            "Web Technologies",
-            "Open Source",
-            "Automation",
-            "UI/UX Design"
+        self.job_title = "Just a person"
+        self.os = "Linux (btw)"
+        self.obsessions = [
+            "Science",
+            "A little bit of coding",
+            "Linux rabbit holes",
+            "Pretty interfaces",
+            "Automating boring stuff",
         ]
+        self.bugs_created = float("inf")
+        self.bugs_fixed = "most of them"
 
-    def current_status(self):
-        return "Learning, building and improving."
+    def status(self):
+        return "Not a pro. Just curious. Mostly caffeinated."
 
 
-me = Developer()
-print(me.current_status())
+me = RegularHuman()
+print(me.status())
 ```
 
-- Building practical software projects.
-- Exploring Python and modern web technologies.
-- Working with Linux and developer tools.
-- Interested in clean code and modern interfaces.
-- Always learning something new.
+- Not a "software developer". Just a human who likes figuring out how things work.
+- Builds small projects for school and for fun.
+- Lives on Linux and enjoys breaking and fixing the setup.
+- Believes everything should look clean (and have dark mode).
+- Learns something new every day, forgets something else.
 
-## `02 // TECH_STACK`
+## `02 // STATS` (self-rated, totally scientific)
+
+```text
+CURIOSITY      [████████████████████] 100%
+LINUX          [██████████████░░░░░░]  70%
+CODING         [████████████░░░░░░░░]  60%
+CLEAN UI       [███████████████░░░░░]  75%
+SLEEP          [████░░░░░░░░░░░░░░░░]  20%
+"IT WORKS ON MY MACHINE"  [████████████████████] 100%
+```
+
+## `03 // TECH_STACK`
 
 <div align="center">
 
@@ -82,13 +96,13 @@ print(me.current_status())
 
 </div>
 
-## `03 // FEATURED_PROJECTS`
+## `04 // PROJECTS`
 
 ### `01. QUIZ`
 
-**Interactive Classroom Quiz Platform**
+**A homemade Kahoot for class**
 
-A real-time quiz application with a host dashboard, student participation, QR-based joining and results export.
+Real-time quiz with a host dashboard, students joining by QR code, and results export. Yes, I built my own Kahoot.
 
 [→ View Repository](https://github.com/artyk468-png/quiz)
 
@@ -96,7 +110,7 @@ A real-time quiz application with a host dashboard, student participation, QR-ba
 
 **Modern Cryptographic Algorithms**
 
-An interactive presentation built with Reveal.js, Vite, HTML, CSS and JavaScript.
+An interactive presentation built with Reveal.js, Vite, HTML, CSS and JavaScript. Slides, but make them nerdy.
 
 [→ View Repository](https://github.com/artyk468-png/cryptography-presentation)
 
@@ -104,11 +118,11 @@ An interactive presentation built with Reveal.js, Vite, HTML, CSS and JavaScript
 
 **Interactive Presentation Project**
 
-A custom-built web presentation with interactive logic and modern visual design.
+A custom web presentation with interactive logic and a modern look.
 
 [→ View Repository](https://github.com/artyk468-png/gproject)
 
-## `04 // GITHUB_STATISTICS`
+## `05 // GITHUB_STATS`
 
 <div align="center">
 
@@ -120,7 +134,7 @@ A custom-built web presentation with interactive logic and modern visual design.
 
 </div>
 
-## `05 // CONTRIBUTION_ACTIVITY`
+## `06 // ACTIVITY`
 
 <div align="center">
 
@@ -128,21 +142,65 @@ A custom-built web presentation with interactive logic and modern visual design.
 
 </div>
 
-## `06 // CURRENT_MISSION`
+## `07 // FAQ`
+
+<details>
+<summary><b>Are you a software developer?</b></summary>
+
+Nope. Just a regular human who got a bit too into science and tech.
+
+</details>
+
+<details>
+<summary><b>Why Arch Linux?</b></summary>
+
+Because I like fixing things that weren't broken yet.
+
+</details>
+
+<details>
+<summary><b>Does your code work?</b></summary>
+
+On my machine, yes.
+
+</details>
+
+<details>
+<summary><b>Dark mode or light mode?</b></summary>
+
+Dark. Obviously. Light mode is a cry for help.
+
+</details>
+
+## `08 // PATCH_NOTES`
+
+```diff
++ v2.0: now with 100% more curiosity
++ Added: a custom Kahoot nobody asked for
++ Added: slides with way too much interactivity
+- Removed: "Software Developer" (too serious)
+! Known issue: sleep not found
+! Known issue: still down the Linux rabbit hole
+```
+
+## `09 // CURRENT_MISSION`
 
 ```bash
 $ whoami
 artyk468-png
 
 $ cat mission.txt
-- Build useful applications
-- Improve programming skills
-- Explore Linux and open source
-- Create modern web experiences
-- Keep learning
+- Build useful (and fun) stuff
+- Figure out how things work
+- Dive deeper into Linux and open source
+- Never stop learning
 
-$ echo "SYSTEM STATUS: ACTIVE"
-SYSTEM STATUS: ACTIVE
+$ sudo make me_a_sandwich
+[sudo] password for human:
+Okay.
+
+$ echo "SYSTEM STATUS: CURIOUS"
+SYSTEM STATUS: CURIOUS
 ```
 
 ---
@@ -153,6 +211,6 @@ SYSTEM STATUS: ACTIVE
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:39ff14&height=100&section=footer" width="100%" alt="Terminal green footer" />
 
-**`BUILD // LEARN // IMPROVE`**
+**`LEARN // BREAK // FIX // REPEAT`**
 
 </div>
