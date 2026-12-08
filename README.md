@@ -1,17 +1,17 @@
 <div align="center">
 
-# `artyk468-png`
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:39ff14&height=200&section=header&text=artyk468-png&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Regular%20human%20%7C%20slightly%20obsessed%20with%20science&descAlignY=58&descSize=18" width="100%" alt="Header" />
 
 ### `> REGULAR_HUMAN.exe`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+just+a+regular+human.;Slightly+obsessed+with+science+%26+tech.;I+break+things.+Then+I+fix+them.;I+use+Arch%2C+btw.;Loading+curiosity...+100%25" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+just+a+regular+human.;Slightly+obsessed+with+science+%26+tech.;It%27s+not+a+bug%2C+it%27s+a+feature.;Works+on+my+machine.+%C2%AF%5C_%28%E3%83%84%29_%2F%C2%AF;Have+you+tried+turning+it+off+and+on+again%3F;Loading+curiosity...+100%25" alt="Typing SVG" />
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
 │  USER      : artyk468-png                                    │
 │  SPECIES   : Regular human                                   │
 │  OBSESSION : Science, a little too much                      │
-│  OS        : Linux (Arch, btw)                               │
+│  OS        : Linux (it just works... after 6 hours)          │
 │  MOOD      : Curious                                         │
 │  STATUS    : Learning, breaking, fixing                      │
 └──────────────────────────────────────────────────────────────┘
@@ -32,7 +32,7 @@ class RegularHuman:
     def __init__(self):
         self.username = "artyk468-png"
         self.job_title = "Just a person"
-        self.os = "Linux (btw)"
+        self.os = "Linux"
         self.obsessions = [
             "Science",
             "A little bit of coding",
@@ -42,6 +42,7 @@ class RegularHuman:
         ]
         self.bugs_created = float("inf")
         self.bugs_fixed = "most of them"
+        self.excuse = "It's not a bug, it's a feature"
 
     def status(self):
         return "Not a pro. Just curious. Mostly caffeinated."
@@ -65,7 +66,7 @@ LINUX          [██████████████░░░░░░]  7
 CODING         [████████████░░░░░░░░]  60%
 CLEAN UI       [███████████████░░░░░]  75%
 SLEEP          [████░░░░░░░░░░░░░░░░]  20%
-"IT WORKS ON MY MACHINE"  [████████████████████] 100%
+"WORKS ON MY MACHINE"  [██████████████████] 100%
 ```
 
 ## `03 // TECH_STACK`
@@ -122,7 +123,27 @@ A custom web presentation with interactive logic and a modern look.
 
 [→ View Repository](https://github.com/artyk468-png/gproject)
 
-## `05 // GITHUB_STATS`
+## `05 // ACHIEVEMENTS_UNLOCKED`
+
+```text
+[x] 🏆 Built my own Kahoot (nobody asked, did it anyway)
+[x] 🏆 Made slides that actually do things
+[x] 🏆 Survived a Linux install without crying (mostly)
+[x] 🏆 Typed "git push" with confidence
+[x] 🏆 Said "it's a feature" with a straight face
+[ ] 🔒 Touch grass (in progress)
+[ ] 🔒 Sleep 8 hours (locked)
+```
+
+## `06 // TROPHIES`
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=artyk468-png&theme=matrix&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="GitHub Trophies" />
+
+</div>
+
+## `07 // GITHUB_STATS`
 
 <div align="center">
 
@@ -134,7 +155,7 @@ A custom web presentation with interactive logic and a modern look.
 
 </div>
 
-## `06 // ACTIVITY`
+## `08 // ACTIVITY`
 
 <div align="center">
 
@@ -142,7 +163,7 @@ A custom web presentation with interactive logic and a modern look.
 
 </div>
 
-## `07 // FAQ`
+## `09 // FAQ`
 
 <details>
 <summary><b>Are you a software developer?</b></summary>
@@ -161,7 +182,7 @@ Because I like fixing things that weren't broken yet.
 <details>
 <summary><b>Does your code work?</b></summary>
 
-On my machine, yes.
+On my machine, yes. ¯\\_(ツ)\_/¯
 
 </details>
 
@@ -172,18 +193,34 @@ Dark. Obviously. Light mode is a cry for help.
 
 </details>
 
-## `08 // PATCH_NOTES`
+<details>
+<summary><b>Tabs or spaces?</b></summary>
+
+Yes.
+
+</details>
+
+<details>
+<summary><b>How do you exit Vim?</b></summary>
+
+I'll tell you when I figure it out.
+
+</details>
+
+## `10 // PATCH_NOTES`
 
 ```diff
 + v2.0: now with 100% more curiosity
 + Added: a custom Kahoot nobody asked for
 + Added: slides with way too much interactivity
++ Added: trophies, because why not
 - Removed: "Software Developer" (too serious)
 ! Known issue: sleep not found
 ! Known issue: still down the Linux rabbit hole
+! Known issue: "it's not a bug, it's a feature" has stopped convincing anyone
 ```
 
-## `09 // CURRENT_MISSION`
+## `11 // CURRENT_MISSION`
 
 ```bash
 $ whoami
@@ -199,6 +236,9 @@ $ sudo make me_a_sandwich
 [sudo] password for human:
 Okay.
 
+$ rm -rf /doubts
+Permission granted. Doubts deleted.
+
 $ echo "SYSTEM STATUS: CURIOUS"
 SYSTEM STATUS: CURIOUS
 ```
@@ -209,8 +249,8 @@ SYSTEM STATUS: CURIOUS
 
 ### `> END_OF_TRANSMISSION`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:39ff14&height=100&section=footer" width="100%" alt="Terminal green footer" />
-
 **`LEARN // BREAK // FIX // REPEAT`**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:39ff14&height=100&section=footer" width="100%" alt="Footer" />
 
 </div>
