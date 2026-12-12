@@ -1,0 +1,70 @@
+
+name: REGULAR_HUMAN.exe — Profile Synchronization
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-synchronization
+  cancel-in-progress: false
+
+jobs:
+  synchronize:
+    name: Synchronize Human OS
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Initialize Python environment
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Initialize system
+        run: |
+          echo "========================================"
+          echo "REGULAR_HUMAN.exe — Automation Engine"
+          echo "========================================"
+          python --version
+          gh --version
+
+      - name: Synchronize GitHub data
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/refresh.py
+
+      - name: Publish generated content
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md assets/ data/
+
+          if git diff --cached --quiet; then
+            echo "No changes detected."
+            exit 0
+          fi
+
+          git commit -m "chore: synchronize human profile [skip ci]"
+          git push origin HEAD:main
+
+      - name: Generate execution summary
+        run: |
+          echo "## REGULAR_HUMAN.exe" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "Profile synchronization completed." >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Repository data synchronized" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Activity data synchronized" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Visual assets regenerated" >> "$GITHUB_STEP_SUMMARY"
+          echo "- README assembled" >> "$GITHUB_STEP_SUMMARY"

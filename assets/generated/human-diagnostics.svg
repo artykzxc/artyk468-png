@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="790"
+     viewBox="0 0 1200 790"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Human Diagnostics</title>
+
+  <desc id="desc">
+    A playful fictional terminal describing
+    curiosity, learning and personal philosophy.
+  </desc>
+
+  <style>
+
+    text {
+      font-family: monospace;
+    }
+
+    .indicator {
+      animation: pulse 3s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: .35; }
+      50% { opacity: 1; }
+    }
+
+    
+    .command-frame {
+      opacity: 0;
+      animation: command-cycle
+                 30s linear infinite;
+    }
+
+    @keyframes command-cycle {
+      0% { opacity: 0; }
+      1.66667% { opacity: 1; }
+      15.00000% { opacity: 1; }
+      16.66667% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    
+
+        .command-0 {
+          animation-delay: -30s;
+        }
+        
+
+        .command-1 {
+          animation-delay: -25s;
+        }
+        
+
+        .command-2 {
+          animation-delay: -20s;
+        }
+        
+
+        .command-3 {
+          animation-delay: -15s;
+        }
+        
+
+        .command-4 {
+          animation-delay: -10s;
+        }
+        
+
+        .command-5 {
+          animation-delay: -5s;
+        }
+        
+    .thought-frame {
+      opacity: 0;
+      animation: thought-cycle
+                 48s linear infinite;
+    }
+
+    @keyframes thought-cycle {
+      0% { opacity: 0; }
+      0.83333% { opacity: 1; }
+      7.50000% { opacity: 1; }
+      8.33333% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    
+
+        .thought-0 {
+          animation-delay: -48s;
+        }
+        
+
+        .thought-1 {
+          animation-delay: -44s;
+        }
+        
+
+        .thought-2 {
+          animation-delay: -40s;
+        }
+        
+
+        .thought-3 {
+          animation-delay: -36s;
+        }
+        
+
+        .thought-4 {
+          animation-delay: -32s;
+        }
+        
+
+        .thought-5 {
+          animation-delay: -28s;
+        }
+        
+
+        .thought-6 {
+          animation-delay: -24s;
+        }
+        
+
+        .thought-7 {
+          animation-delay: -20s;
+        }
+        
+
+        .thought-8 {
+          animation-delay: -16s;
+        }
+        
+
+        .thought-9 {
+          animation-delay: -12s;
+        }
+        
+
+        .thought-10 {
+          animation-delay: -8s;
+        }
+        
+
+        .thought-11 {
+          animation-delay: -4s;
+        }
+        
+
+    @media (prefers-reduced-motion: reduce) {
+
+      * {
+        animation: none !important;
+      }
+
+      .command-frame,
+      .thought-frame {
+        opacity: 0;
+      }
+
+      .command-0,
+      .thought-0 {
+        opacity: 1;
+      }
+
+    }
+
+  </style>
+
+  <rect width="1200" height="790"
+        rx="20" fill="#080d12"/>
+
+  
+    <rect x="1" y="1"
+          width="1198" height="43"
+          rx="18" fill="#101e25"/>
+    
+    <circle cx="25"
+            cy="22" r="5"
+            fill="#ff5f57"/>
+    
+    <circle cx="45"
+            cy="22" r="5"
+            fill="#febc2e"/>
+    
+    <circle cx="65"
+            cy="22" r="5"
+            fill="#28c840"/>
+    
+    <text x="600" y="27"
+          font-size="13"
+          fill="#94a3b8"
+          text-anchor="middle"
+          font-weight="normal">
+      artykzxc@human-os:~
+    </text>
+    
+    <text x="35" y="86"
+          font-size="27"
+          fill="#4ade80"
+          text-anchor="start"
+          font-weight="bold">
+      HUMAN DIAGNOSTICS
+    </text>
+    
+    <text x="35" y="110"
+          font-size="13"
+          fill="#94a3b8"
+          text-anchor="start"
+          font-weight="normal">
+      An ordinary human. An unfinished story.
+    </text>
+    
+    <text x="1165" y="85"
+          font-size="12"
+          fill="#67e8f9"
+          text-anchor="end"
+          font-weight="normal">
+      PERSONALITY ENGINE / V1
+    </text>
+    
+    <path d="M35 130H1165"
+          stroke="#4ade80"
+          opacity=".16"/>
+    
+    <rect x="35" y="150"
+          width="555" height="52"
+          rx="8" fill="#101e25"/>
+    
+    <circle cx="52"
+            cy="176"
+            r="4"
+            fill="#4ade80"
+            class="indicator"
+            style="animation-delay:-0.0s"/>
+    
+    <text x="65" y="180"
+          font-size="13"
+          fill="#e2e8f0"
+          text-anchor="start"
+          font-weight="normal">
+      Human identity
+    </text>
+    
+    <text x="575" y="180"
+          font-size="12"
+          fill="#4ade80"
+          text-anchor="end"
+          font-weight="normal">
+      [DETECTED]
+    </text>
+    
+    <rect x="610" y="150"
+          width="555" height="52"
+          rx="8" fill="#101e25"/>
+    
+    <circle cx="627"
+            cy="176"
+            r="4"
+            fill="#4ade80"
+            class="indicator"
+            style="animation-delay:-0.3s"/>
+    
+    <text x="640" y="180"
+          font-size="13"
+          fill="#e2e8f0"
+          text-anchor="start"
+          font-weight="normal">
+      Curiosity engine
+    </text>
+    
+    <text x="1150" y="180"
+          font-size="12"
+          fill="#4ade80"
+          text-anchor="end"
+          font-weight="normal">
+      [ONLINE]
+    </text>
+    
+    <rect x="35" y="212"
+          width="555" height="52"
+          rx="8" fill="#101e25"/>
+    
+    <circle cx="52"
+            cy="238"
+            r="4"
+            fill="#67e8f9"
+            class="indicator"
+            style="animation-delay:-0.6s"/>
+    
+    <text x="65" y="242"
+          font-size="13"
+          fill="#e2e8f0"
+          text-anchor="start"
+          font-weight="normal">
+      Knowledge database
+    </text>
+    
+    <text x="575" y="242"
+          font-size="12"
+          fill="#67e8f9"
+          text-anchor="end"
+          font-weight="normal">
+      [EXPANDING]
+    </text>
+    
+    <rect x="610" y="212"
+          width="555" height="52"
+          rx="8" fill="#101e25"/>
+    
+    <circle cx="627"
+            cy="238"
+            r="4"
+            fill="#4ade80"
+            class="indicator"
+            style="animation-delay:-0.8999999999999999s"/>
+    
+    <text x="640" y="242"
+          font-size="13"
+          fill="#e2e8f0"
+          text-anchor="start"
+          font-weight="normal">
+      Learning service
+    </text>
+    
+    <text x="1150" y="242"
+          font-size="12"
+          fill="#4ade80"
+          text-anchor="end"
+          font-weight="normal">
+      [RUNNING]
+    </text>
+    
+    <rect x="35" y="274"
+          width="555" height="52"
+          rx="8" fill="#101e25"/>
+    
+    <circle cx="52"
+            cy="300"
+            r="4"
+            fill="#fbbf24"
+            class="indicator"
+            style="animation-delay:-1.2s"/>
+    
+    <text x="65" y="304"
+          font-size="13"
+          fill="#e2e8f0"
+          text-anchor="start"
+          font-weight="normal">
+      Expert mode
+    </text>
+    
+    <text x="575" y="304"
+          font-size="12"
+          fill="#fbbf24"
+          text-anchor="end"
+          font-weight="normal">
+      [NOT INSTALLED]
+    </text>
+    
+    <rect x="610" y="274"
+          width="555" height="52"
+          rx="8" fill="#101e25"/>
+    
+    <circle cx="627"
+            cy="300"
+            r="4"
+            fill="#67e8f9"
+            class="indicator"
+            style="animation-delay:-1.5s"/>
+    
+    <text x="640" y="304"
+          font-size="13"
+          fill="#e2e8f0"
+          text-anchor="start"
+          font-weight="normal">
+      Perfection module
+    </text>
+    
+    <text x="1150" y="304"
+          font-size="12"
+          fill="#67e8f9"
+          text-anchor="end"
+          font-weight="normal">
+      [NOT REQUIRED]
+    </text>
+    
+    <rect x="35" y="336"
+          width="555" height="52"
+          rx="8" fill="#101e25"/>
+    
+    <circle cx="52"
+            cy="362"
+            r="4"
+            fill="#67e8f9"
+            class="indicator"
+            style="animation-delay:-1.7999999999999998s"/>
+    
+    <text x="65" y="366"
+          font-size="13"
+          fill="#e2e8f0"
+          text-anchor="start"
+          font-weight="normal">
+      Future destination
+    </text>
+    
+    <text x="575" y="366"
+          font-size="12"
+          fill="#67e8f9"
+          text-anchor="end"
+          font-weight="normal">
+      [UNKNOWN]
+    </text>
+    
+    <rect x="610" y="336"
+          width="555" height="52"
+          rx="8" fill="#101e25"/>
+    
+    <circle cx="627"
+            cy="362"
+            r="4"
+            fill="#4ade80"
+            class="indicator"
+            style="animation-delay:-2.1s"/>
+    
+    <text x="640" y="366"
+          font-size="13"
+          fill="#e2e8f0"
+          text-anchor="start"
+          font-weight="normal">
+      Human version
+    </text>
+    
+    <text x="1150" y="366"
+          font-size="12"
+          fill="#4ade80"
+          text-anchor="end"
+          font-weight="normal">
+      [UNFINISHED]
+    </text>
+    
+    <path d="M35 410H1165"
+          stroke="#4ade80"
+          opacity=".16"/>
+    
+    <text x="35" y="442"
+          font-size="15"
+          fill="#4ade80"
+          text-anchor="start"
+          font-weight="normal">
+      01 / TERMINAL SESSION
+    </text>
+    
+    <rect x="35" y="460"
+          width="1130" height="105"
+          rx="10" fill="#101e25"/>
+    
+    <path d="M35 585H1165"
+          stroke="#4ade80"
+          opacity=".16"/>
+    
+    <text x="35" y="617"
+          font-size="15"
+          fill="#4ade80"
+          text-anchor="start"
+          font-weight="normal">
+      02 / HUMAN THOUGHTS
+    </text>
+    
+    <rect x="35" y="635"
+          width="1130" height="65"
+          rx="10" fill="#101e25"/>
+    
+    <path d="M35 720H1165"
+          stroke="#4ade80"
+          opacity=".16"/>
+    
+    <text x="35" y="750"
+          font-size="12"
+          fill="#4ade80"
+          text-anchor="start"
+          font-weight="normal">
+      CURIOSITY OVER EGO.
+    </text>
+    
+    <text x="1165" y="750"
+          font-size="12"
+          fill="#94a3b8"
+          text-anchor="end"
+          font-weight="normal">
+      HUMAN STATUS: WORK IN PROGRESS_
+    </text>
+    
+    <text x="35" y="773"
+          font-size="10"
+          fill="#94a3b8"
+          text-anchor="start"
+          font-weight="normal">
+      No skill ratings. No expert claims. Just learning.
+    </text>
+    
+  
+    <g class="command-frame command-0">
+      <text x="55" y="494"
+            fill="#4ade80"
+            font-size="15">
+        $ whoami
+      </text>
+
+      <text x="55" y="531"
+            fill="#e2e8f0"
+            font-size="14">
+        Just an ordinary human.
+      </text>
+    </g>
+    
+    <g class="command-frame command-1">
+      <text x="55" y="494"
+            fill="#4ade80"
+            font-size="15">
+        $ uname -s
+      </text>
+
+      <text x="55" y="531"
+            fill="#e2e8f0"
+            font-size="14">
+        Linux
+      </text>
+    </g>
+    
+    <g class="command-frame command-2">
+      <text x="55" y="494"
+            fill="#4ade80"
+            font-size="15">
+        $ cat mission.txt
+      </text>
+
+      <text x="55" y="531"
+            fill="#e2e8f0"
+            font-size="14">
+        Learn. Experiment. Understand. Repeat.
+      </text>
+    </g>
+    
+    <g class="command-frame command-3">
+      <text x="55" y="494"
+            fill="#4ade80"
+            font-size="15">
+        $ sudo become-expert
+      </text>
+
+      <text x="55" y="531"
+            fill="#e2e8f0"
+            font-size="14">
+        Error: understanding cannot be installed.
+      </text>
+    </g>
+    
+    <g class="command-frame command-4">
+      <text x="55" y="494"
+            fill="#4ade80"
+            font-size="15">
+        $ echo $CURIOSITY
+      </text>
+
+      <text x="55" y="531"
+            fill="#e2e8f0"
+            font-size="14">
+        Still online.
+      </text>
+    </g>
+    
+    <g class="command-frame command-5">
+      <text x="55" y="494"
+            fill="#4ade80"
+            font-size="15">
+        $ git status
+      </text>
+
+      <text x="55" y="531"
+            fill="#e2e8f0"
+            font-size="14">
+        Human is a work in progress.
+      </text>
+    </g>
+    
+  
+    <g class="thought-frame thought-0">
+      <text x="600" y="674"
+            text-anchor="middle"
+            font-size="17"
+            fill="#67e8f9">
+        Still figuring things out.
+      </text>
+    </g>
+    
+    <g class="thought-frame thought-1">
+      <text x="600" y="674"
+            text-anchor="middle"
+            font-size="17"
+            fill="#67e8f9">
+        Not an expert. Just curious.
+      </text>
+    </g>
+    
+    <g class="thought-frame thought-2">
+      <text x="600" y="674"
+            text-anchor="middle"
+            font-size="17"
+            fill="#67e8f9">
+        There is always something new to learn.
+      </text>
+    </g>
+    
+    <g class="thought-frame thought-3">
+      <text x="600" y="674"
+            text-anchor="middle"
+            font-size="17"
+            fill="#67e8f9">
+        Understanding takes time.
+      </text>
+    </g>
+    
+    <g class="thought-frame thought-4">
+      <text x="600" y="674"
+            text-anchor="middle"
+            font-size="17"
+            fill="#67e8f9">
+        Sometimes the bug is the lesson.
+      </text>
+    </g>
+    
+    <g class="thought-frame thought-5">
+      <text x="600" y="674"
+            text-anchor="middle"
+            font-size="17"
+            fill="#67e8f9">
+        The universe has no README.md.
+      </text>
+    </g>
+    
+    <g class="thought-frame thought-6">
+      <text x="600" y="674"
+            text-anchor="middle"
+            font-size="17"
+            fill="#67e8f9">
+        One experiment at a time.
+      </text>
+    </g>
+    
+    <g class="thought-frame thought-7">
+      <text x="600" y="674"
+            text-anchor="middle"
+            font-size="17"
+            fill="#67e8f9">
+        Being a beginner is allowed.
+      </text>
+    </g>
+    
+    <g class="thought-frame thought-8">
+      <text x="600" y="674"
+            text-anchor="middle"
+            font-size="17"
+            fill="#67e8f9">
+        Knowledge is a journey, not a destination.
+      </text>
+    </g>
+    
+    <g class="thought-frame thought-9">
+      <text x="600" y="674"
+            text-anchor="middle"
+            font-size="17"
+            fill="#67e8f9">
+        Small experiments can lead to big questions.
+      </text>
+    </g>
+    
+    <g class="thought-frame thought-10">
+      <text x="600" y="674"
+            text-anchor="middle"
+            font-size="17"
+            fill="#67e8f9">
+        Not everything needs to be perfect.
+      </text>
+    </g>
+    
+    <g class="thought-frame thought-11">
+      <text x="600" y="674"
+            text-anchor="middle"
+            font-size="17"
+            fill="#67e8f9">
+        Hello, world. Again.
+      </text>
+    </g>
+    
+
+  <rect x="1" y="1"
+        width="1198" height="788"
+        rx="19" fill="none"
+        stroke="#4ade80"
+        stroke-opacity=".2"/>
+
+</svg>

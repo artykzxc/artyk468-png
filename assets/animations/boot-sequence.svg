@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1100" height="500"
+     viewBox="0 0 1100 500"
+     role="img"
+     aria-labelledby="title">
+
+  <title id="title">
+    Human OS boot sequence
+  </title>
+
+  <defs>
+    <linearGradient id="progress">
+      <stop offset="0" stop-color="#4ade80"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+
+    <pattern id="scanlines"
+             width="4" height="4"
+             patternUnits="userSpaceOnUse">
+      <path d="M0 0H4"
+            stroke="#4ade80"
+            opacity=".025"/>
+    </pattern>
+  </defs>
+
+  <style>
+    text {
+      font-family: monospace;
+    }
+
+    .boot-row {
+      animation: appear .45s ease-out both;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateX(-8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .progress {
+      transform-origin: 40px 0;
+      animation: loading 5.5s ease-out both;
+    }
+
+    @keyframes loading {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+
+    .complete {
+      animation: appear .5s 5.5s both;
+    }
+
+    .cursor {
+      animation: blink 1s steps(1) infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .boot-row, .progress, .complete, .cursor {
+        animation: none;
+      }
+    }
+  </style>
+
+  <rect width="1100" height="500"
+        rx="16" fill="#080d12"/>
+
+  <rect x="1" y="1"
+        width="1098" height="498"
+        rx="15" fill="none"
+        stroke="#4ade80"
+        stroke-opacity=".2"/>
+
+  <rect width="1100" height="44"
+        rx="16" fill="#101e25"/>
+
+  <circle cx="24" cy="22" r="5" fill="#ff5f57"/>
+  <circle cx="43" cy="22" r="5" fill="#febc2e"/>
+  <circle cx="62" cy="22" r="5" fill="#28c840"/>
+
+  <text x="550" y="27"
+        text-anchor="middle"
+        font-size="13" fill="#94a3b8">
+    artykzxc@human-os — boot.log
+  </text>
+
+  <text x="40" y="83"
+        font-size="25"
+        font-weight="bold"
+        fill="#4ade80">
+    HUMAN BIOS v3.0
+  </text>
+
+  <text x="1050" y="82"
+        text-anchor="end"
+        font-size="12"
+        fill="#94a3b8">
+    CURIOSITY TERMINAL
+  </text>
+
+  <path d="M40 100H1060"
+        stroke="#4ade80"
+        opacity=".2"/>
+
+  
+    <g class="boot-row"
+       style="animation-delay:0.0s">
+
+      <circle cx="48" cy="130" r="3"
+              fill="#4ade80"/>
+
+      <text x="65" y="135"
+            fill="#e2e8f0"
+            font-size="16">
+        Human identity
+      </text>
+
+      <line x1="350" y1="130"
+            x2="880" y2="130"
+            stroke="#94a3b8"
+            stroke-dasharray="2 8"
+            opacity=".18"/>
+
+      <text x="1050" y="135"
+            text-anchor="end"
+            font-size="14"
+            fill="#4ade80">
+        [DETECTED]
+      </text>
+
+    </g>
+    
+    <g class="boot-row"
+       style="animation-delay:0.65s">
+
+      <circle cx="48" cy="162" r="3"
+              fill="#4ade80"/>
+
+      <text x="65" y="167"
+            fill="#e2e8f0"
+            font-size="16">
+        Curiosity engine
+      </text>
+
+      <line x1="350" y1="162"
+            x2="880" y2="162"
+            stroke="#94a3b8"
+            stroke-dasharray="2 8"
+            opacity=".18"/>
+
+      <text x="1050" y="167"
+            text-anchor="end"
+            font-size="14"
+            fill="#4ade80">
+        [ONLINE]
+      </text>
+
+    </g>
+    
+    <g class="boot-row"
+       style="animation-delay:1.3s">
+
+      <circle cx="48" cy="194" r="3"
+              fill="#4ade80"/>
+
+      <text x="65" y="199"
+            fill="#e2e8f0"
+            font-size="16">
+        Knowledge database
+      </text>
+
+      <line x1="350" y1="194"
+            x2="880" y2="194"
+            stroke="#94a3b8"
+            stroke-dasharray="2 8"
+            opacity=".18"/>
+
+      <text x="1050" y="199"
+            text-anchor="end"
+            font-size="14"
+            fill="#4ade80">
+        [EXPANDING]
+      </text>
+
+    </g>
+    
+    <g class="boot-row"
+       style="animation-delay:1.9500000000000002s">
+
+      <circle cx="48" cy="226" r="3"
+              fill="#4ade80"/>
+
+      <text x="65" y="231"
+            fill="#e2e8f0"
+            font-size="16">
+        Science interface
+      </text>
+
+      <line x1="350" y1="226"
+            x2="880" y2="226"
+            stroke="#94a3b8"
+            stroke-dasharray="2 8"
+            opacity=".18"/>
+
+      <text x="1050" y="231"
+            text-anchor="end"
+            font-size="14"
+            fill="#4ade80">
+        [CONNECTED]
+      </text>
+
+    </g>
+    
+    <g class="boot-row"
+       style="animation-delay:2.6s">
+
+      <circle cx="48" cy="258" r="3"
+              fill="#4ade80"/>
+
+      <text x="65" y="263"
+            fill="#e2e8f0"
+            font-size="16">
+        Linux environment
+      </text>
+
+      <line x1="350" y1="258"
+            x2="880" y2="258"
+            stroke="#94a3b8"
+            stroke-dasharray="2 8"
+            opacity=".18"/>
+
+      <text x="1050" y="263"
+            text-anchor="end"
+            font-size="14"
+            fill="#4ade80">
+        [READY]
+      </text>
+
+    </g>
+    
+    <g class="boot-row"
+       style="animation-delay:3.25s">
+
+      <circle cx="48" cy="290" r="3"
+              fill="#4ade80"/>
+
+      <text x="65" y="295"
+            fill="#e2e8f0"
+            font-size="16">
+        Creative experiments
+      </text>
+
+      <line x1="350" y1="290"
+            x2="880" y2="290"
+            stroke="#94a3b8"
+            stroke-dasharray="2 8"
+            opacity=".18"/>
+
+      <text x="1050" y="295"
+            text-anchor="end"
+            font-size="14"
+            fill="#4ade80">
+        [LOADED]
+      </text>
+
+    </g>
+    
+    <g class="boot-row"
+       style="animation-delay:3.9000000000000004s">
+
+      <circle cx="48" cy="322" r="3"
+              fill="#fbbf24"/>
+
+      <text x="65" y="327"
+            fill="#e2e8f0"
+            font-size="16">
+        Perfection module
+      </text>
+
+      <line x1="350" y1="322"
+            x2="880" y2="322"
+            stroke="#94a3b8"
+            stroke-dasharray="2 8"
+            opacity=".18"/>
+
+      <text x="1050" y="327"
+            text-anchor="end"
+            font-size="14"
+            fill="#fbbf24">
+        [NOT INSTALLED]
+      </text>
+
+    </g>
+    
+    <g class="boot-row"
+       style="animation-delay:4.55s">
+
+      <circle cx="48" cy="354" r="3"
+              fill="#4ade80"/>
+
+      <text x="65" y="359"
+            fill="#e2e8f0"
+            font-size="16">
+        Learning service
+      </text>
+
+      <line x1="350" y1="354"
+            x2="880" y2="354"
+            stroke="#94a3b8"
+            stroke-dasharray="2 8"
+            opacity=".18"/>
+
+      <text x="1050" y="359"
+            text-anchor="end"
+            font-size="14"
+            fill="#4ade80">
+        [RUNNING]
+      </text>
+
+    </g>
+    
+
+  <rect x="40" y="395"
+        width="1020" height="9"
+        rx="4" fill="#101e25"/>
+
+  <rect class="progress"
+        x="40" y="395"
+        width="1020" height="9"
+        rx="4" fill="url(#progress)"/>
+
+  <g class="complete">
+
+    <text x="40" y="435"
+          font-size="17"
+          fill="#4ade80">
+      BOOT COMPLETE — READY TO LEARN
+    </text>
+
+    <text x="40" y="465"
+          font-size="13"
+          fill="#94a3b8">
+      No expert mode. Just curiosity.
+    </text>
+
+    <rect class="cursor"
+          x="295" y="452"
+          width="8" height="16"
+          fill="#4ade80"/>
+
+    <text x="1060" y="435"
+          text-anchor="end"
+          font-size="14"
+          fill="#4ade80">
+      100%
+    </text>
+
+  </g>
+
+  <rect width="1100" height="500"
+        rx="16" fill="url(#scanlines)"/>
+
+</svg>

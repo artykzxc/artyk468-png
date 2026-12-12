@@ -1,0 +1,76 @@
+
+{
+  "title": "Knowledge Galaxy",
+  "subtitle": "A map of things I am curious about.",
+  "domains": [
+    {
+      "id": "science",
+      "name": "Science",
+      "color": "#67e8f9",
+      "topics": [
+        "Physics",
+        "Mathematics",
+        "Information Theory",
+        "Simulation"
+      ]
+    },
+    {
+      "id": "programming",
+      "name": "Programming",
+      "color": "#4ade80",
+      "topics": [
+        "Python",
+        "JavaScript",
+        "C++",
+        "Algorithms"
+      ]
+    },
+    {
+      "id": "web",
+      "name": "Web",
+      "color": "#c084fc",
+      "topics": [
+        "HTML",
+        "CSS",
+        "Vite",
+        "Reveal.js",
+        "FastAPI",
+        "WebSockets"
+      ]
+    },
+    {
+      "id": "design",
+      "name": "Design",
+      "color": "#f472b6",
+      "topics": [
+        "UI / UX",
+        "SVG",
+        "Animation",
+        "Visualization"
+      ]
+    },
+    {
+      "id": "systems",
+      "name": "Systems",
+      "color": "#fbbf24",
+      "topics": [
+        "Git",
+        "GitHub",
+        "Networking",
+        "Information Security"
+      ]
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "color": "#60a5fa",
+      "topics": [
+        "Arch Linux",
+        "CachyOS",
+        "Hyprland",
+        "Fish",
+        "Caelestia"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+
+{
+  "schema_version": 1,
+  "profile_version": "3.0.0",
+  "identity": {
+    "username": "artykzxc",
+    "name": "Artyk",
+    "alias": "REGULAR_HUMAN.exe",
+    "title": "Just a human",
+    "subtitle": "Ordinary human. Curious mind.",
+    "status": "Learning in progress",
+    "description": "Just a regular person exploring science, technology and the world around me.",
+    "philosophy": "Learn. Experiment. Understand. Repeat."
+  },
+  "interests": [
+    "Science",
+    "Technology",
+    "Programming",
+    "Linux",
+    "Open source",
+    "Physics",
+    "Creative experiments",
+    "Beautiful interfaces"
+  ],
+  "environment": {
+    "os": "CachyOS",
+    "base": "Arch Linux",
+    "compositor": "Hyprland",
+    "shell": "Fish",
+    "desktop_shell": "Caelestia"
+  },
+  "messages": [
+    "Hello, world.",
+    "Still figuring things out.",
+    "Curiosity is always online.",
+    "One experiment at a time.",
+    "Understanding takes time.",
+    "Not everything needs to be perfect.",
+    "There is always something new to learn."
+  ],
+  "theme": {
+    "name": "Curiosity Terminal",
+    "background": "#080d12",
+    "surface": "#101e25",
+    "border": "#233b42",
+    "primary": "#4ade80",
+    "secondary": "#67e8f9",
+    "warning": "#fbbf24",
+    "text": "#e2e8f0",
+    "muted": "#94a3b8"
+  },
+  "links": {
+    "github": "https://github.com/artykzxc",
+    "repositories": "https://github.com/artykzxc?tab=repositories"
+  }
+}

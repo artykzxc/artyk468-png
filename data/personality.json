@@ -1,0 +1,100 @@
+
+{
+  "schema_version": 1,
+  "diagnostics": [
+    {
+      "name": "Human identity",
+      "status": "DETECTED",
+      "type": "success"
+    },
+    {
+      "name": "Curiosity engine",
+      "status": "ONLINE",
+      "type": "success"
+    },
+    {
+      "name": "Knowledge database",
+      "status": "EXPANDING",
+      "type": "info"
+    },
+    {
+      "name": "Learning service",
+      "status": "RUNNING",
+      "type": "success"
+    },
+    {
+      "name": "Expert mode",
+      "status": "NOT INSTALLED",
+      "type": "warning"
+    },
+    {
+      "name": "Perfection module",
+      "status": "NOT REQUIRED",
+      "type": "info"
+    },
+    {
+      "name": "Future destination",
+      "status": "UNKNOWN",
+      "type": "info"
+    },
+    {
+      "name": "Human version",
+      "status": "UNFINISHED",
+      "type": "success"
+    }
+  ],
+  "thoughts": [
+    "Still figuring things out.",
+    "Not an expert. Just curious.",
+    "There is always something new to learn.",
+    "Understanding takes time.",
+    "Sometimes the bug is the lesson.",
+    "The universe has no README.md.",
+    "One experiment at a time.",
+    "Being a beginner is allowed.",
+    "Knowledge is a journey, not a destination.",
+    "Small experiments can lead to big questions.",
+    "Not everything needs to be perfect.",
+    "Hello, world. Again."
+  ],
+  "commands": [
+    {
+      "input": "whoami",
+      "output": "Just an ordinary human."
+    },
+    {
+      "input": "uname -s",
+      "output": "Linux"
+    },
+    {
+      "input": "cat mission.txt",
+      "output": "Learn. Experiment. Understand. Repeat."
+    },
+    {
+      "input": "sudo become-expert",
+      "output": "Error: understanding cannot be installed."
+    },
+    {
+      "input": "echo $CURIOSITY",
+      "output": "Still online."
+    },
+    {
+      "input": "git status",
+      "output": "Human is a work in progress."
+    }
+  ],
+  "philosophy": [
+    "Curiosity over ego.",
+    "Understanding over memorization.",
+    "Experiments over assumptions.",
+    "Progress over perfection.",
+    "Learning over pretending."
+  ],
+  "easter_eggs": [
+    "There is no final version of a human.",
+    "404: Perfect human not found.",
+    "Achievement unlocked: asked another question.",
+    "The answer might be another question.",
+    "Made of atoms. Powered by curiosity."
+  ]
+}
