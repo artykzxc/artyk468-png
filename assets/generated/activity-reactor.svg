@@ -108,7 +108,7 @@
           fill="#4ade80"
           text-anchor="start"
           font-weight="bold">
-      110
+      111
     </text>
     
     <rect x="605" y="115"
@@ -132,7 +132,7 @@
           fill="#4ade80"
           text-anchor="start"
           font-weight="bold">
-      93
+      94
     </text>
     
     <rect x="890" y="115"
@@ -3147,7 +3147,7 @@
               width="17.00"
               height="17.00"
               rx="2"
-              fill="#17452e">
+              fill="#4ade80">
           <title>2026-12-02: 5 contributions</title>
         </rect>
         
@@ -3155,7 +3155,7 @@
               width="17.00"
               height="17.00"
               rx="2"
-              fill="#207b42">
+              fill="#4ade80">
           <title>2026-12-03: 15 contributions</title>
         </rect>
         
@@ -3163,7 +3163,7 @@
               width="17.00"
               height="17.00"
               rx="2"
-              fill="#17452e">
+              fill="#4ade80">
           <title>2026-12-04: 5 contributions</title>
         </rect>
         
@@ -3171,7 +3171,7 @@
               width="17.00"
               height="17.00"
               rx="2"
-              fill="#17452e">
+              fill="#4ade80">
           <title>2026-12-05: 4 contributions</title>
         </rect>
         
@@ -3203,7 +3203,7 @@
               width="17.00"
               height="17.00"
               rx="2"
-              fill="#17452e">
+              fill="#4ade80">
           <title>2026-12-08: 5 contributions</title>
         </rect>
         
@@ -3211,23 +3211,23 @@
               width="17.00"
               height="17.00"
               rx="2"
-              fill="#17452e">
-          <title>2026-12-09: 1 contributions</title>
+              fill="#32b95d">
+          <title>2026-12-09: 3 contributions</title>
         </rect>
         
         <rect x="1112.00" y="390.00"
               width="17.00"
               height="17.00"
               rx="2"
-              fill="#32b95d">
-          <title>2026-12-10: 23 contributions</title>
+              fill="#4ade80">
+          <title>2026-12-10: 21 contributions</title>
         </rect>
         
         <rect x="1112.00" y="410.00"
               width="17.00"
               height="17.00"
               rx="2"
-              fill="#32b95d">
+              fill="#4ade80">
           <title>2026-12-11: 21 contributions</title>
         </rect>
         
@@ -3236,7 +3236,7 @@
               height="17.00"
               rx="2"
               fill="#4ade80">
-          <title>2026-12-12: 31 contributions</title>
+          <title>2026-12-12: 32 contributions</title>
         </rect>
         
     <text x="35" y="342"
